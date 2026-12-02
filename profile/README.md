@@ -34,7 +34,6 @@ We also build and maintain open-source tools and Lab software where we test the 
 
 | Repository | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| [**astack**](https://github.com/comonadhq/astack) | One plugin that gives coding agents a full working method: planning, test-first slices, review, hardening and safe merges. Builds for Claude Code, Codex, Cursor, Grok Build and Agent Skills clients. Adapts pstack, Matt Pocock's skills and the Cursor team kit (MIT). | `TypeScript` `MIT` | [Source](https://github.com/comonadhq/astack) |
 | [**cocode**](https://github.com/comonadhq/cocode) | CoCode: personal fork of T3 Code | `TypeScript` `MIT` | [Source](https://github.com/comonadhq/cocode) |
 | [**stanene**](https://github.com/comonadhq/stanene) | Stanene Browser — fast macOS Chromium browser built with Rust and gpui | `Rust` `GPL-3.0` | [stanene.comonad.co.uk](https://stanene.comonad.co.uk) |
 | [**sumdoor**](https://github.com/comonadhq/sumdoor) | Agent-native personal finance: multi-currency ledger, bank sync, envelope budgets, net worth, tRPC, REST, MCP, and CLI. | `TypeScript` `AGPL-3.0` | [sumdoor.com](https://sumdoor.com) |
@@ -46,6 +45,7 @@ We also build and maintain open-source tools and Lab software where we test the 
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| [**astack**](https://github.com/vahaah/astack) | Plugin and CLI giving coding agents a full working method: planning, test-first slices, review, hardening, and change proofs. | `TypeScript` `MIT` | [Source](https://github.com/vahaah/astack) |
 | [**Proxed.AI**](https://github.com/nech-ai/proxed) | Split-key AI API proxy for iOS apps verified with Apple DeviceCheck. Self-hosted from public source. | `TypeScript` `AGPL-3.0` | [proxed.ai](https://proxed.ai) · [Source](https://github.com/nech-ai/proxed) |
 | [**Plop**](https://github.com/plop-email/plop) | Stores and normalises inbound email via UI and API for operations, workflows, and test automation. | `TypeScript` `AGPL-3.0` | [plop.email](https://plop.email) · [Source](https://github.com/plop-email/plop) |
 | [**Notiterms**](https://notiterms.com) | Monitors published vendor terms and alerts compliance and commercial teams when terms change. | `Lab` | [notiterms.com](https://notiterms.com) |
