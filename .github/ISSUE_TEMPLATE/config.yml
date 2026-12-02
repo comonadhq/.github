@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Comonad website
+    url: https://comonad.co.uk
+    about: Services, approach, guides, and Lab overview.
+  - name: Security disclosure
+    url: https://github.com/comonadhq/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately instead of opening a public issue.

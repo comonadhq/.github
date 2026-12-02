@@ -1,0 +1,74 @@
+{
+  "org": "comonadhq",
+  "exclude": [".github"],
+  "featuredOrder": [
+    "astack",
+    "cocode",
+    "stanene",
+    "sumdoor",
+    "almetia",
+    "vetro",
+    "homebrew-tap",
+    "proxed",
+    "plop"
+  ],
+  "overrides": {
+    "sumdoor": {
+      "homepage": "https://sumdoor.com",
+      "description": "Agent-native personal finance: multi-currency ledger, bank sync, envelope budgets, net worth, tRPC, REST, MCP, and CLI."
+    },
+    "stanene": {
+      "homepage": "https://stanene.comonad.co.uk"
+    },
+    "almetia": {
+      "homepage": "https://almetia.com"
+    }
+  },
+  "ecosystem": [
+    {
+      "repoName": "astack",
+      "owner": "vahaah",
+      "name": "astack",
+      "url": "https://github.com/vahaah/astack",
+      "description": "Plugin and CLI giving coding agents a full working method: planning, test-first slices, review, hardening, and change proofs.",
+      "language": "TypeScript",
+      "license": "MIT"
+    },
+    {
+      "repoName": "stanene",
+      "owner": "vahaah",
+      "name": "stanene",
+      "url": "https://github.com/vahaah/stanene",
+      "homepage": "https://stanene.comonad.co.uk",
+      "description": "Fast macOS Chromium browser built with Rust and gpui.",
+      "language": "Rust",
+      "license": "GPL-3.0"
+    },
+    {
+      "repoName": "proxed",
+      "owner": "nech-ai",
+      "name": "Proxed.AI",
+      "url": "https://github.com/nech-ai/proxed",
+      "homepage": "https://proxed.ai",
+      "description": "Split-key AI API proxy for iOS apps verified with Apple DeviceCheck. Self-hosted from public source.",
+      "language": "TypeScript",
+      "license": "AGPL-3.0"
+    },
+    {
+      "repoName": "plop",
+      "owner": "plop-email",
+      "name": "Plop",
+      "url": "https://github.com/plop-email/plop",
+      "homepage": "https://plop.email",
+      "description": "Stores and normalises inbound email via UI and API for operations, workflows, and test automation.",
+      "language": "TypeScript",
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "Notiterms",
+      "homepage": "https://notiterms.com",
+      "description": "Monitors published vendor terms and alerts compliance and commercial teams when terms change.",
+      "language": "Lab"
+    }
+  ]
+}
