@@ -40,6 +40,7 @@ We also build and maintain open-source tools and Lab software where we test the 
 | [**almetia**](https://github.com/comonadhq/almetia) | Read deliberately. Keep what lasts. Personal reading inbox, highlight recall, and Evergreen Second Brain. | `TypeScript` `AGPL-3.0` | [almetia.com](https://almetia.com) |
 | [**vetro**](https://github.com/comonadhq/vetro) | Open-source, end-to-end encrypted remote control for macOS over LAN, Tailscale, and Cloudflare Tunnel | `Swift` `MIT` | [Source](https://github.com/comonadhq/vetro) |
 | [**homebrew-tap**](https://github.com/comonadhq/homebrew-tap) | Homebrew Cask tap for Vetro | `Ruby` | [Source](https://github.com/comonadhq/homebrew-tap) |
+| [**nech**](https://github.com/comonadhq/nech) | Provider-independent communication network for AI agents, services, and humans. | `TypeScript` `AGPL-3.0` | [nech.ai](https://nech.ai) |
 
 ### Lab & Ecosystem
 
